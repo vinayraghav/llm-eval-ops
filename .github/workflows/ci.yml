@@ -1,3 +1,4 @@
+
 name: CI Evaluation Gate
 
 on:
@@ -17,4 +18,4 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
       - name: Run deterministic eval & API tests
-        run: pytest -v
+        run: python -m pytest -v
